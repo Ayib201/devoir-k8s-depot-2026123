@@ -1,0 +1,9 @@
+matricule  : 2026123
+empreinte  : n° 1
+date (UTC) : 2026-12-23 20:48:34
+machine    : DESKTOP-8NC83HS — Linux 6.18.58.1-microsoft-standard-WSL2
+contexte   : docker-desktop
+namespace  : ex-2026123 (uid bf57f536-c235-4a1e-8a0f-f7ebae17e909)
+nœuds      : docker-desktop=192.168.65.3 uid=8b980ad6-2b03-4105-b752-7669202c7ee2 créé=2026-11-13T19:21:17Z 
+kubelet    : v1.36.1
+EMPREINTE  : 5b5cbeb85502
